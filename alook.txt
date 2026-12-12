@@ -72,3 +72,6 @@ x-91short.com##.msop100
 x-91short.com##.player-info
 ||nowcighskv.icu^
 ||nowcighskv.top^
+||iislm2.com/^
+||iislm.com/^
+*.icu/*
